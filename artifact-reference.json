@@ -1,0 +1,11 @@
+{
+  "paper_version": "AINA v8.2",
+  "artifact_version": "1.0.0-rc.1",
+  "repository": "https://github.com/cesarcastellonUNF/beyondfptas-aina",
+  "revision": "ef8b6263a07dd4512476dc49bfc59964a437de79",
+  "source_tree": "3b75d3c39cd183bda1b6f1aeba46fc6db3f45a41",
+  "fixed_url": "https://github.com/cesarcastellonUNF/beyondfptas-aina/tree/ef8b6263a07dd4512476dc49bfc59964a437de79",
+  "citation_key": "castellon2026artifact",
+  "manuscript": "paper/AINA_v1.tex",
+  "manuscript_sha256": "b899bb520d25ee020430c7f2f04ae688d8a5c3c5d2a2de3ced12786fb05c5829"
+}

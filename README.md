@@ -2,6 +2,8 @@
 
 Artifact version: **1.0.0-rc.1** (release candidate).
 
+The paper's [fixed artifact reference and citation](docs/PAPER_REFERENCE.md) identify revision `ef8b6263a07dd4512476dc49bfc59964a437de79`. A separate paper copy adds the repository link and reference while preserving the supplied manuscript.
+
 Code and evidence for **Beyond Reward: Evaluating Security Outcomes in Autonomous Cyber Defense**. The authoritative supplied submission is [`paper/AINA_v1.tex`](paper/AINA_v1.tex). The package contains the recorded AINA campaign, its implementation lineage, and scripts for recomputing the reported results.
 
 ## Reproduce the submitted numbers

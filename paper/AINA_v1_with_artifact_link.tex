@@ -1,0 +1,339 @@
+\documentclass[runningheads]{llncs}
+\usepackage{booktabs,amsmath,graphicx,pgfplots,url}
+\usepackage{graphicx}
+\usepackage{float}
+\pgfplotsset{compat=1.18}
+\title{Beyond Reward: Evaluating Security Outcomes in Autonomous Cyber Defense}
+\titlerunning{Beyond Reward in Autonomous Cyber Defense}
+\author{Cesar Castellon\inst{1} \and Swapnoneel Roy\inst{1} \and Ayan Dutta\inst{1} \and Prithviraj Dasgupta\inst{2}}
+\authorrunning{C. Castellon et al.}
+\institute{University of North Florida, Jacksonville, FL, USA \and U.S. Naval Research Laboratory, USA}
+\begin{document}
+\maketitle
+\begin{abstract}
+Aggregate reward is a convenient evaluation signal for autonomous cyber defense, but its improvement need not imply reduced compromise. We examine this distinction using an archived CybORG v2.1 campaign comparing budgeted proactive deception followed by reactive control against a shared reactive-only baseline. The campaign comprises 18,000 evaluation records and 400 separate calibration episodes, spanning nine policy variants, two scripted adversaries, two deployment caps, and five repetition blocks. Frozen-calibration opening policies improve reward in all four attacker–cap settings, but privileged compromise exposure is inconclusive in one. Increasing the deployment cap against Meander improves reward by 2.51 points while increasing exposure by 10.81 host-turns. Reward accounting attributes 6.62 of the 9.13-point improvement against Meander at cap eight to fewer Restore actions. We introduce a descriptive cross-metric comparison of budget choices, a counterfactual reward-accounting sensitivity analysis, and a rate-based response diagnostic. The results motivate reporting security outcomes separately from aggregate reward; they do not establish causal decoy effectiveness or the superiority of a particular optimizer.
+\keywords{Autonomous cyberdefense \and Reward evaluation \and Cyber deception \and Security metrics \and CybORG}
+\end{abstract}
+\section{Introduction}
+\label{sec:introduction}
+
+Autonomous cyber-defense agents must balance the protection
+of networked assets against the operational costs of defensive
+interventions. Simulation environments such as CybORG provide
+a common interface for evaluating sequential defensive decisions
+under partial observability and adversarial uncertainty
+\cite{standen2021cyborg,kiely2023autonomous}.
+Reinforcement learning represents one approach to addressing
+this challenge \cite{foley2022autonomous}. However, evaluating
+the effectiveness of an autonomous defender constitutes a
+distinct research problem from designing or optimizing its
+underlying decision-making policy.
+
+A common approach to evaluating autonomous cyber-defense
+agents is to measure cumulative reward over an episode.
+Such a scalar reward function may combine confidentiality
+loss, availability loss, and defensive action costs into
+a single performance indicator. Although this aggregation
+facilitates policy comparison, it can conceal important
+differences among individual security objectives.
+For example, a defender may achieve a higher cumulative
+reward by reducing costly remediation actions without
+necessarily achieving a corresponding reduction in
+privileged compromise exposure. Consequently, improvements
+in aggregate reward should not automatically be interpreted
+as improvements in every dimension of security effectiveness.
+
+This study investigates these issues in the context of
+budget-aware cyber deception, where an autonomous defender
+deploys a bounded sequence of proactive decoy actions before
+transitioning to a shared reactive defense policy.
+The experimental setting provides an opportunity to examine
+the interaction between proactive protection, reactive
+intervention, operational efficiency, and adversarial outcomes.
+Rather than introducing a new learning or optimization
+algorithm, this work focuses on the validity and
+interpretability of the metrics used to evaluate autonomous
+cyber-defense policies.
+
+\noindent
+Specifically, we investigate the following research questions:
+
+\begin{itemize}
+
+    \item \textbf{RQ1: Reward–Security Alignment.}
+    Does an improvement in cumulative reward consistently
+    correspond to a reduction in privileged compromise
+    exposure?
+
+    \item \textbf{RQ2: Deployment Budget Sensitivity.}
+    Does increasing the opening deployment budget improve
+    both aggregate reward and individual security outcomes?
+
+    \item \textbf{RQ3: Metric Interpretability.}
+    How do defensive action costs, incomplete event
+    observations, and measurement thresholds influence
+    the assessment of autonomous cyber-defense effectiveness?
+
+\end{itemize}
+
+\noindent
+To address these questions, we conduct a multidimensional
+evaluation using CybORG v2.1, CAGE Challenge 2, Scenario 2.
+The experimental campaign comprises 400 calibration episodes
+and 18,000 evaluation records, covering nine policy variants,
+two scripted adversaries, two opening deployment budgets,
+and five repetition blocks. The evaluation distinguishes
+cumulative reward from privileged compromise exposure,
+detection, response, remediation, and actual adversarial
+impact. Pointwise confidence intervals and threshold
+sensitivity analyzes are used to characterize uncertainty
+and support appropriately bounded interpretations of
+the observed outcomes.
+
+\noindent
+The {\bf principal contributions} of this work are as follows:
+
+\begin{itemize}
+
+    \item \textbf{Multidimensional security evaluation:}
+    We examine the effectiveness of autonomous cyber-defense
+ using complementary operational and security metrics,
+    rather than relying exclusively on cumulative reward.
+
+    \item \textbf{Empirical analysis of reward
+–security disagreement:}
+    We identify experimental conditions under which
+    improvements in mean cumulative reward coexist with
+    inconclusive reductions in privileged compromise
+    exposure.
+
+    \item \textbf{Reward decomposition and sensitivity
+    analysis:}
+    We investigate the contribution of defensive action-costs
+ to observed reward improvements and examine
+    how alternative action-cost weights influence the
+    interpretation of policy effectiveness.
+
+    \item \textbf{Count–rate disagreement in response
+    evaluation:}
+    We demonstrate how absolute event counts and
+    normalized response rates can lead to different
+    assessments of defensive performance.
+
+    \item \textbf{Evaluation methodology and limitations:}
+    We identify methodological considerations for
+    interpreting autonomous cyber-defense experiments,
+    including calibration separation, measurement
+    uncertainty, policy equivalence, and the limitations
+    of causal attribution.
+
+\end{itemize}
+
+The findings motivate a broader perspective on the
+evaluation of AI-enabled cybersecurity systems:
+aggregate reward is a useful indicator of performance,
+but it should be interpreted alongside explicit security
+and operational metrics. By distinguishing these
+dimensions, this study contributes toward more transparent,
+interpretable, and operationally meaningful assessments
+of autonomous cyber-defense policies.
+\section{Background and related work}
+CybORG represents cyber defense as a sequence of actions and observations over a simulated network \cite{standen2021cyborg}. Prior work studies autonomous agents and reinforcement learning in cyber defense \cite{kiely2023autonomous,foley2022autonomous,morris2025evaluating}. Deception has also been incorporated into simulation environments for autonomous defense \cite{walter2021deception}. Our setting combines a constrained opening policy with a common reactive controller. The allocation perspective is related to budgeted mitigation selection in Bayesian attack graphs \cite{royblue}; however, this evaluation neither validates Bayesian inference nor claims an advantage for approximation algorithms. The emphasis is on the interpretation of measured outcomes rather than the optimization of the surrogate.
+\section{Evaluation framework}
+\subsection{Separating reward from security outcomes}
+For episode $e$ with horizon $H=100$, the logged reward is
+\begin{equation}R_e=-L_e^{\mathrm{conf}}-L_e^{\mathrm{avail}}-L_e^{\mathrm{action}}.\end{equation}
+Higher reward means a smaller combined penalty. It does not imply a smaller value of every component. We measure privileged compromise exposure independently:
+\begin{equation}X_e=\sum_{t=1}^{H}\sum_{h\ne\mathrm{User0}}\mathbf{1}\{h\text{ has a privileged Red session after step }t\}.\end{equation}
+This unweighted host-turn count uses root on Linux and SYSTEM on Windows. It can exceed the episode horizon. It is not a count of successful Impact actions, nor does it weight assets by criticality.
+
+Let $\Delta R$ and $\Delta X$ denote policy-minus-baseline mean differences. Desirable directions are $\Delta R>0$ and $\Delta X<0$. A descriptive comparison of two policies $a,b$ declares $a$ dominant over $b$ in the two measured means when $R_a\ge R_b$ and $X_a\le X_b$, with at least one strict inequality. This definition is a screening aid, not a statistical dominance test or a comprehensive security criterion.
+\subsection{Event outcomes}
+A compromise event begins at the first post-step state with a Red session on an included host. Detection is the first ordinary wrapper flag during the event. Response is the first completion boundary of an attempted Remove or Restore targeting an event active before that step. Remediation additionally requires reported success and the absence of Red after the action. These are distinct events, and their delays are measured from onset. Missing stages before clearance or episode end remain missing; clearance without the stage is a competing termination. Conditional observed-delay means therefore cannot be interpreted as unconditional time-to-remediation estimates. No independent-censoring assumption is made.
+\section{Experimental design}
+The archived campaign uses CybORG v2.1 CAGE Challenge 2 Scenario 2 in simulation mode through ChallengeWrapper. The adversaries are B\_lineAgent and RedMeanderAgent. All compared policies share a fallback that restores the highest-value flagged host or otherwise monitors. User0 is excluded. This is not the official BlueReactRestoreAgent or a comparison against the challenge leaderboard.
+
+
+Figure~\ref{fig:defense_framework} illustrates the
+experimental framework adopted in this study.
+The defender operates within an adversarial
+environment in which proactive deception and reactive
+defense compete for a finite action budget.
+Following the deployment of selected decoy bundles,
+control is transferred to a common reactive policy.
+Unlike evaluations that rely exclusively on cumulative
+reward, our methodology examines multiple dimensions
+of defensive effectiveness, including compromise
+exposure, detection, response, remediation, and
+adversarial impact.
+
+
+
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=\textwidth]
+    {figures/defense_framework.png}
+    \caption{Conceptual overview of the autonomous
+    cyber-defense evaluation framework. Budget-aware
+    decoy selection is followed by an opening deployment
+    phase and a shared reactive defense policy in CybORG.
+    Defensive effectiveness is assessed using multiple
+    complementary security and performance metrics.}
+    \label{fig:defense_framework}
+\end{figure}
+
+
+
+Opening policies choose compatible bundles from seven manually specified alternatives. Costs are deployment steps and groups prevent overlapping alternatives from being selected together. Frozen host-loss scores are estimated from 40 separate reactive-only episodes per attacker and repetition; a fixed factor $q=0.4$ is used in the additive surrogate. The calibrated selectors use identical weights. Caps of four and eight allow openings of three and six actions respectively for the frozen selectors. Opening actions displace reactive turns, so comparisons concern the combined policy, not the isolated causal effect of decoys.
+
+Nine arms comprise reactive-only, frozen FPTAS, exact dynamic programming, greedy value, greedy density, random, nominal-weight FPTAS, uniform-weight FPTAS and adaptive-weight FPTAS. Two attackers, two caps, five repetitions and 100 episodes per cell give 18,000 evaluation records. The 400 calibration episodes are separate. Reactive-only records are duplicated across caps and do not provide independent evidence. Reset seeds are shared across arms, but subsequent trajectories may diverge through action-dependent random consumption. For each contrast we use the five repetition-level means of seed-matched differences. Pointwise 95\% intervals are $\bar d\pm t_{.975,4}s_d/\sqrt{5}$. They are not adjusted for multiplicity and are based on only five blocks.
+
+The source manuscript reports an archive of 18,400 episode summaries, 1,840,000 step records and 786,029 event records, with 76,890 successful logged deployments. The present analysis uses the reported v8.2 aggregate results, not the preliminary TRUST submission results; we have not independently rerun the simulator or audited the raw archive for this manuscript.
+
+% BEGIN ARTIFACT AVAILABILITY
+\paragraph{Replication package.}
+The replication package is publicly available at
+\url{https://github.com/cesarcastellonUNF/beyondfptas-aina}
+(artifact version \texttt{1.0.0-rc.1})~\cite{castellon2026artifact}.
+The cited revision fixes the recorded planner and evaluator,
+configurations, simulator source snapshot, calibration and evaluation
+logs, and analysis scripts. The package distinguishes verification
+of archived observations from fresh simulator execution.
+% END ARTIFACT AVAILABILITY
+\section{Results}
+\subsection{RQ1: Reward and exposure agreement}
+Table~\ref{tab:main} reports the frozen-calibration policy contrasts. All four reward intervals exclude zero, whereas the Meander cap-eight exposure interval spans zero. The evidence supports lower exposure in three settings, not all four. Figure~\ref{fig:quadrant} displays the means in a common objective space. The upper-left quadrant indicates simultaneous mean improvement in both metrics; the cap-eight Meander point is outside that quadrant, although its exposure interval crosses zero.
+\begin{table}[t]\caption{Frozen calibrated policy minus reactive-only baseline. Pointwise 95\% intervals over five repetition means.}\label{tab:main}\centering\small
+\begin{tabular}{lrrr}\toprule Attacker & Cap & Reward gain & Exposure change (host-turns)\\\midrule
+B-line &4&15.01 [11.42,18.60]&$-32.89$ [$-36.02,-29.76$]\\
+B-line &8&14.73 [11.17,18.28]&$-27.48$ [$-30.99,-23.98$]\\
+Meander &4&6.62 [5.21,8.03]&$-9.82$ [$-17.13,-2.51$]\\
+Meander &8&9.13 [7.51,10.74]&0.99 [$-7.15$,9.13]\\\bottomrule\end{tabular}\end{table}
+\begin{figure}[t]\centering
+\begin{tikzpicture}\begin{axis}[width=.92\textwidth,height=6cm,xlabel={Exposure change (host-turns; lower is better)},ylabel={Reward gain (higher is better)},xmin=-40,xmax=12,ymin=0,ymax=21,grid=major,legend pos=south west]
+\addplot+[only marks,mark=*,error bars/.cd,x dir=both,x explicit,y dir=both,y explicit] coordinates {(-32.89,15.0106) +- (3.1348,3.5941) (-27.482,14.726) +- (3.5036,3.5533)};\addlegendentry{B-line}
+\addplot+[only marks,mark=square*,error bars/.cd,x dir=both,x explicit,y dir=both,y explicit] coordinates {(-9.82,6.6196) +- (7.3136,1.4065) (.992,9.1254) +- (8.1421,1.6108)};\addlegendentry{Meander}
+\addplot[black,dashed,forget plot] coordinates {(0,0)(0,21)};
+\node[anchor=south east,font=\scriptsize] at (axis cs:-32.89,15.01) {4};\node[anchor=north west,font=\scriptsize] at (axis cs:-27.48,14.73) {8};\node[anchor=north east,font=\scriptsize] at (axis cs:-9.82,6.62) {4};\node[anchor=south west,font=\scriptsize] at (axis cs:.99,9.13) {8};
+\end{axis}\end{tikzpicture}
+\caption{Joint objective view of reward and exposure differences. Labels indicate deployment caps. Error bars are marginal pointwise intervals, not joint confidence regions.}\label{fig:quadrant}\end{figure}
+\subsection{RQ2: Budget choice and objective conflict}
+Direct paired contrasts between cap eight and cap four reveal that the larger opening increases exposure for both adversaries. For B-line, reward changes by $-0.285$ (95\% interval $[-0.328,-0.241]$) and exposure by $+5.41$ ($[3.96,6.85]$). For Meander, reward changes by $+2.51$ ($[1.48,3.53]$) and exposure by $+10.81$ ($[5.87,15.75]$). Under the two-mean dominance definition, cap four dominates cap eight for B-line. Neither cap dominates the other for Meander. This is a new descriptive interpretation of existing contrasts, not a new experiment. The two tested caps do not identify a global optimum.
+
+Frozen FPTAS, exact DP and both greedy selectors select identical ordered plans and produce identical outcomes across 2,000 matched evaluations per selector. Consequently, differences in these outcomes cannot be attributed to an optimizer-specific benefit. Uniform weighting against Meander at cap four yields 15.64 more compromised host-turns than frozen calibration (interval $[10.61,20.67]$), despite no clear reward difference. This provides a further example of the importance of measuring exposure separately. Calibration is attacker-specific and has not been evaluated under attacker shift.
+\subsection{RQ3: Reward accounting and incomplete observations}
+No availability loss or Red Impact attempts or successes were observed anywhere in the campaign. Hence availability protection cannot be assessed. For Meander at cap eight, mean Restore attempts decrease from 42.696 to 36.076, accounting for 6.620 reward points; confidentiality loss decreases from 14.4268 to 11.9214, accounting for 2.5054 points. Together these account for the 9.1254-point gain. The action-cost share is $6.620/9.1254\approx72.5\%$. This derived proportion is descriptive and does not establish that omitted Restore actions were unnecessary.
+\begin{figure}[t]\centering\begin{tikzpicture}\begin{axis}[xbar stacked,width=.85\textwidth,height=3.8cm,xmin=0,xmax=10,ytick={1},yticklabels={Meander, cap 8},xlabel={Reward gain (points)},legend style={at={(.5,-.35)},anchor=north,legend columns=2}]
+\addplot coordinates {(6.620,1)};\addlegendentry{Action cost}
+\addplot coordinates {(2.5054,1)};\addlegendentry{Confidentiality loss}
+\end{axis}\end{tikzpicture}\caption{Accounting decomposition of the reported mean reward gain. Availability contribution is zero.}\label{fig:decomp}\end{figure}
+
+Table~\ref{tab:events} shows that observed response delays and missing response rates convey different information. Meander at cap eight has a shorter conditional mean delay but a higher missing-response rate than baseline. The event count also decreases, so an absolute-count guard can pass even when the rate increases. Neither statistic alone establishes improved response reliability.
+\begin{table}[t]\caption{Observed response-delay contrasts and missing response outcomes. Baseline missing rates: B-line 3.24\%, Meander 4.90\%.}\label{tab:events}\centering\small\begin{tabular}{lrrr}\toprule Attacker & Cap & Delay change [95\% interval] & Missing / events (\%)\\\midrule
+B-line&4&$-0.017$ [$-0.047$,0.013]&275/22556 (1.22)\\
+B-line&8&0.055 [0.032,0.078]&359/22066 (1.63)\\
+Meander&4&$-0.004$ [$-0.034$,0.026]&978/19657 (4.98)\\
+Meander&8&$-0.046$ [$-0.069,-0.024$]&1028/19016 (5.41)\\\bottomrule\end{tabular}\end{table}
+
+The archived descriptive screen requires nonnegative mean reward gain, no mean exposure increase, at most one turn of observed response-delay increase, all paired response means, no increase in missing-response counts, and successful deployment. Pass counts are 5/5, 5/5, 5/5 and 2/5 in table order. Across 36 threshold combinations reported in the source manuscript, ranges are 4--5, 0--5, 2--5 and 2--4 passing repetitions respectively. These are threshold-sensitive classifications, not estimated probabilities of safety. The screen was selected during exploration.
+\subsection{New analysis: sensitivity to action-cost weighting}
+To distinguish evaluation preferences from policy behavior, define an alternative score $R_e(w)=-L_e^{\mathrm{conf}}-L_e^{\mathrm{avail}}-wL_e^{\mathrm{action}}$, with $w\geq0$. Holding the recorded trajectories fixed, the Meander cap-eight contrast becomes
+\begin{equation}
+\Delta R(w)=2.5054+6.620w.
+\end{equation}
+At $w=0$, the gain is 2.5054 points; at $w=0.5$, it is 5.8154; at the original $w=1$, it is 9.1254; and at $w=2$, it is 15.7454. Action savings account for more than half the gain when $w>2.5054/6.620\approx0.3785$. The positive mean score contrast persists for all nonnegative weights in this particular comparison, yet the exposure contrast remains inconclusive. Thus even eliminating action cost from the score does not make confidentiality loss equivalent to unweighted privileged exposure. This is an algebraic sensitivity analysis of reported component means, not a simulator rerun; confidence intervals for reweighted scores require the paired component records and their covariance.
+\begin{figure}[t]\centering
+\begin{tikzpicture}\begin{axis}[width=.85\textwidth,height=5cm,xlabel={Action-cost weight $w$},ylabel={Mean reward gain},xmin=0,xmax=2,ymin=0,ymax=17,grid=major]
+\addplot[blue,thick,domain=0:2]{2.5054+6.620*x};
+\addplot[only marks,mark=*,black] coordinates {(0,2.5054)(.5,5.8154)(1,9.1254)(2,15.7454)};
+\addplot[dashed,gray] coordinates {(1,0)(1,9.1254)};
+\end{axis}\end{tikzpicture}
+\caption{Post hoc reweighting of recorded mean reward components for Meander at cap eight. The original weight is one. No policy is retrained or re-executed.}\label{fig:weights}
+\end{figure}
+\subsection{New analysis: count--rate disagreement}
+For Meander at cap eight, the missing-response count decreases by $61/1089=5.60\%$, but the event denominator decreases by $3197/22213=14.39\%$. The pooled missing-response rate therefore increases by approximately 0.51 percentage points (about 10.3\% relative to baseline, using unrounded counts). A count-only guard and a rate-only guard would consequently disagree for this aggregate comparison. This diagnostic is not a repetition-level reclassification: pooled counts do not establish which individual repetitions would pass a revised screen. Event dependence also precludes treating the pooled events as independent Bernoulli trials.
+
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=\textwidth]
+    {figures/evaluation_overview.png}
+    \caption{Overview of the multidimensional evaluation
+    of autonomous cyber defense. The analysis distinguishes
+    cumulative reward improvement from compromise exposure,
+    defensive action costs, and sensitivity to reward-function
+    weighting. The results highlight the limitations of
+    relying on a single aggregate performance metric.}
+    \label{fig:evaluation_overview}
+\end{figure}
+
+Figure~\ref{fig:evaluation_overview} synthesizes the
+principal observations from the experimental campaign.
+Although the opening-plus-reactive defense policy
+improves mean cumulative reward across all four
+attacker-budget configurations, the corresponding
+security outcomes are not uniformly conclusive.
+In particular, the Meander configuration with an
+opening budget of eight demonstrates that substantial
+reward improvements can coexist with inconclusive
+reductions in compromise exposure.
+The reward decomposition and sensitivity analyzes
+further emphasize the importance of distinguishing
+operational efficiency from direct security benefits.
+
+
+\section{Implications for autonomous-defense evaluation}
+We recommend reporting a vector of outcomes rather than using reward alone to rank policies: reward components, privileged exposure, event incidence, observed detection/response/remediation delays, missing-stage counts and rates, and actual Impact outcomes. A budget comparison should show both objectives and distinguish mean trade-offs from uncertainty. The proposed reporting practice does not require changing the controller or training reward. It provides a way to expose conflicts that would otherwise be hidden by aggregate performance.
+
+A more informative future evaluation would compare a same-length non-deception opening, extend the reward-weight sensitivity analysis to all arms using paired component records, and evaluate whether conclusions persist under unseen adversaries. Reweighting recorded components would change the evaluation score, not the executed policy; a new training or planning run would be required to assess behavior under a changed objective.
+\section{Limitations and conclusion}
+The campaign uses two scripted attackers, one scenario, a custom fallback, two caps and seven manual bundles. Matched reset seeds do not ensure identical subsequent trajectories. Five repetition blocks provide limited uncertainty estimates, and the intervals are pointwise. The absence of Impact events prevents conclusions about availability. Conditional delay means are subject to changing event populations and competing termination. The analysis cannot isolate deception from displaced reactive actions, establish causality, or generalize to operational networks. It does not demonstrate a new AI algorithm or optimizer advantage.
+
+The new accounting sensitivity and count--rate diagnostics complement the cross-metric comparisons. The reported evidence shows that reward gains can coexist with inconclusive exposure reduction, and that a larger deployment allowance can improve reward while increasing compromise exposure. In the Meander cap-eight case, action-cost savings account for most of the gain. These observations support multidimensional evaluation of autonomous defense and motivate independent validation of security outcomes before operational adoption.
+
+\begin{thebibliography}{8}
+\bibitem{standen2021cyborg}
+Maxwell Standen, Martin Lucas, David Bowman, Toby J. Richer, Junae Kim, and Damian Marriott. 2021.
+CybORG: A Gym for the Development of Autonomous Cyber Agents.
+\emph{arXiv preprint arXiv:2108.09118}.
+\url{https://doi.org/10.48550/arXiv.2108.09118}
+
+\bibitem{kiely2023autonomous}
+Mitchell Kiely, David Bowman, Maxwell Standen, and Christopher Moir. 2023.
+On Autonomous Agents in a Cyber Defence Environment.
+\emph{arXiv preprint arXiv:2309.07388}.
+\url{https://doi.org/10.48550/arXiv.2309.07388}
+
+\bibitem{foley2022autonomous}
+Myles Foley, Chris Hicks, Kate Highnam, and Vasilios Mavroudis. 2022.
+POSTER: Autonomous Network Defence using Reinforcement Learning.
+In \emph{Proceedings of the 2022 ACM Asia Conference on Computer and Communications Security (ASIA CCS)}. ACM.
+\url{https://doi.org/10.1145/3488932.3527286}
+
+\bibitem{walter2021deception}
+Erich Walter, Kimberly Ferguson-Walter, and Ahmad Ridley. 2021.
+Incorporating Deception into CyberBattleSim for Autonomous Defense.
+\emph{arXiv preprint arXiv:2108.13980}.
+\url{https://doi.org/10.48550/arXiv.2108.13980}
+
+\bibitem{royblue}
+Swapnoneel Roy and Prithviraj Dasgupta. 2025.
+Security Risk Mitigation with Bayesian Attack Graphs is Weakly NP-Hard.
+In \emph{2025 IEEE Military Communications Conference (MILCOM)}. IEEE, 7--11.
+\url{https://doi.org/10.1109/MILCOM64451.2025.11310767}
+
+\bibitem{morris2025evaluating}
+Abby Morris, Rachael Procter, and Caroline Wallbank. 2025.
+Evaluating Reinforcement Learning Agents for Autonomous Cyber Defence.
+\emph{Applied AI Letters} 6, 3, Article e125.
+\url{https://doi.org/10.1002/ail2.125}
+
+
+% BEGIN ARTIFACT CITATION
+\bibitem{castellon2026artifact}
+Cesar Castellon, Swapnoneel Roy, Ayan Dutta, and Prithviraj Dasgupta. 2026.
+Beyond Reward: AINA v8.2 replication package.
+Version 1.0.0-rc.1, revision \texttt{ef8b626}.
+\url{https://github.com/cesarcastellonUNF/beyondfptas-aina/tree/ef8b6263a07dd4512476dc49bfc59964a437de79}
+% END ARTIFACT CITATION
+\end{thebibliography}
+\end{document}

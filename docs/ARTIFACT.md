@@ -2,6 +2,8 @@
 
 Artifact version **1.0.0-rc.1** targets the supplied **AINA v8.2** manuscript. Its metadata is in `release.json`, and software citation metadata is in `CITATION.cff`. The label denotes a release candidate, not venue acceptance or a completed public release.
 
+The paper's fixed artifact revision is `ef8b6263a07dd4512476dc49bfc59964a437de79`; its reference record is in `artifact-reference.json` on the current branch. See `docs/PAPER_REFERENCE.md` for the linked paper copy and citation. Subsequent documentation additions do not change the cited snapshot.
+
 ## Reader entry point
 
 Use `docs/QUICKSTART.md` to verify archived results, then `docs/reproduction_guide.md` for a short simulation or a fresh full campaign. Python 3.12, Bash and Git are the tested command-line prerequisites; Graphviz and plotting packages are optional unless figures are being regenerated. Statistical and simulator dependencies use separate environments.
@@ -10,10 +12,10 @@ The package contains complete compressed evidence, the exact recorded campaign s
 
 ## Build a history-free export
 
-Run from a Git checkout containing the desired committed version. Uncommitted changes are not included:
+Run from a Git checkout containing the fixed revision cited by the paper. Uncommitted changes are not included:
 
 ```bash
-python3 tools/build_release.py --revision HEAD --out outputs/release-rc1
+python3 tools/build_release.py --revision ef8b6263a07dd4512476dc49bfc59964a437de79 --out outputs/release-rc1
 python3 tools/verify_release.py \
   --archive outputs/release-rc1/beyondfptas-aina-v8.2-1.0.0-rc.1.zip
 ```
