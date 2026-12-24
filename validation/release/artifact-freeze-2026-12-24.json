@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-24",
+  "artifact_version": "1.0.0-rc.1",
+  "release_url": "https://github.com/cesarcastellonUNF/beyondfptas-aina/releases/tag/aina-v8.2-artifact-1.0.0-rc.1",
+  "release_id": 496276090,
+  "tag": "aina-v8.2-artifact-1.0.0-rc.1",
+  "prerelease": true,
+  "source_commit": "ef8b6263a07dd4512476dc49bfc59964a437de79",
+  "source_tree": "3b75d3c39cd183bda1b6f1aeba46fc6db3f45a41",
+  "anonymous_download_verified": true,
+  "authentication_supplied": false,
+  "assets": [
+    {
+      "name": "beyondfptas-aina-v8.2-1.0.0-rc.1.manifest.json",
+      "url": "https://github.com/cesarcastellonUNF/beyondfptas-aina/releases/download/aina-v8.2-artifact-1.0.0-rc.1/beyondfptas-aina-v8.2-1.0.0-rc.1.manifest.json",
+      "size_bytes": 22589,
+      "sha256": "ff320a8fcb15b46800ea2b4b03265b57c1dc8a293e6e86f3af93d6ec4bfbba1f",
+      "http_status": 200
+    },
+    {
+      "name": "beyondfptas-aina-v8.2-1.0.0-rc.1.sha256",
+      "url": "https://github.com/cesarcastellonUNF/beyondfptas-aina/releases/download/aina-v8.2-artifact-1.0.0-rc.1/beyondfptas-aina-v8.2-1.0.0-rc.1.sha256",
+      "size_bytes": 103,
+      "sha256": "0acf50c358cc06bcdf31ca933ab1939dda340e694e19a61ba530a6a4545d4a62",
+      "http_status": 200
+    },
+    {
+      "name": "beyondfptas-aina-v8.2-1.0.0-rc.1.zip",
+      "url": "https://github.com/cesarcastellonUNF/beyondfptas-aina/releases/download/aina-v8.2-artifact-1.0.0-rc.1/beyondfptas-aina-v8.2-1.0.0-rc.1.zip",
+      "size_bytes": 37962295,
+      "sha256": "f9a6fe2001305e13debff9f31506817726430b12dbc518b17b90251e48ab7eeb",
+      "http_status": 200
+    }
+  ],
+  "canonical_evidence_sha256": "4f6e04ec677efd4a6906368f9711ba439438d41005cfaa7d4ccd45469fff8235",
+  "reader_verification_revision": "4409af7e9a77e5facbef6d2fe1098a1b9cedbd64",
+  "full_campaign_rerun": false,
+  "manuscript_compilation_performed": false
+}
