@@ -10,6 +10,15 @@ Use `docs/QUICKSTART.md` to verify archived results, then `docs/reproduction_gui
 
 The package contains complete compressed evidence, the exact recorded campaign source, a preserved simulator snapshot, the illustrative notebook and historical prototype, and the AINA-specific analysis tools. The original manuscript and evidence are not rewritten. A full campaign was not freshly executed during artifact preparation.
 
+## Source ZIP and custom export
+
+| Format | Obtain it | Integrity checks |
+| --- | --- | --- |
+| GitHub source ZIP | [Download the cited source revision](https://github.com/cesarcastellonUNF/beyondfptas-aina/archive/ef8b6263a07dd4512476dc49bfc59964a437de79.zip), then extract the top-level directory | Run `tools/prepare_evidence.py` and `campaign/verify_manifest.py`; the fixed revision identifies its tracked source files |
+| Custom export ZIP | Build it from a Git checkout with the commands below, or obtain a separately supplied export | Run `tools/verify_release.py` on the ZIP and check its matching `.sha256` sidecar |
+
+GitHub's generated source ZIP has different packaging and directory names from the custom export. It has no embedded `RELEASE_MANIFEST.json`, and the custom export's checksum does not apply to it. The source ZIP's complete bytes may also depend on GitHub's packaging implementation; source-file identity and the canonical evidence checksum are the relevant correspondence checks. A custom export can be rebuilt from the fixed Git revision when its manifest-bearing format is needed. No GitHub Release asset is required to use the source ZIP and reproduce the archived analyses.
+
 ## Build a history-free export
 
 Run from a Git checkout containing the fixed revision cited by the paper. Uncommitted changes are not included:

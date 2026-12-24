@@ -2,6 +2,20 @@
 
 This package supports three distinct checks. Run commands from a complete checkout using Python 3.12, Bash and Git (required by the launcher tests and simulator provenance calls). The analyses use local files only. Allow at least 3 GB of free space for extraction plus an analysis environment; fresh traced simulations require additional space.
 
+## Obtain the fixed source
+
+[Download the source ZIP for the cited revision](https://github.com/cesarcastellonUNF/beyondfptas-aina/archive/ef8b6263a07dd4512476dc49bfc59964a437de79.zip), extract its single top-level directory, and run the commands below from that directory.
+
+Alternatively, use a Git checkout:
+
+```bash
+git clone https://github.com/cesarcastellonUNF/beyondfptas-aina.git
+cd beyondfptas-aina
+git checkout --detach ef8b6263a07dd4512476dc49bfc59964a437de79
+```
+
+GitHub's source ZIP contains the tracked files and differs from the custom export described in `docs/ARTIFACT.md`. It does not contain the custom `RELEASE_MANIFEST.json`. Both routes support the evidence-integrity and analysis commands below; creating a custom export additionally requires a Git checkout.
+
 ## A. Verify the archived experiment and reported numbers
 
 ```bash
