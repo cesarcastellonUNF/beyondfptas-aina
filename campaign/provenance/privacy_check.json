@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-10-25T22:14:43.416697+00:00",
+  "outer_payload_identity_literal_scan": "No known study-author names, local account/host identifiers, account metadata keys or original workspace/home paths detected.",
+  "notebook_metadata": "Only kernel/language metadata retained; cell/output metadata and execution counters cleared; cell source retained.",
+  "simulator_archive": "Git internals omitted; owner/group neutral; timestamps neutral; bundled notebook metadata sanitized.",
+  "upstream_source_path_exceptions": [
+    "Third-party DataGatherer.py contains an upstream example home path.",
+    "Third-party SSHLoginExploit.py contains a sample remote-shell home path."
+  ],
+  "upstream_exceptions_reason": "Preserved as third-party source examples to maintain exact recorded runtime source hashes; these are not experiment-machine paths.",
+  "runtime_source_files_matched": 355,
+  "limits": "Automated scans and metadata inspection reduce identity disclosure; they do not determine notebook redistribution rights or establish conference access."
+}

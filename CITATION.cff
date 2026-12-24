@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript; venue acceptance and publication details are not asserted."
+type: software
+title: "Beyond Reward: AINA v8.2 replication package"
+version: "1.0.0-rc.1"
+license: "GPL-3.0-or-later"
+authors:
+  - family-names: Castellon
+    given-names: Cesar
+  - family-names: Roy
+    given-names: Swapnoneel
+  - family-names: Dutta
+    given-names: Ayan
+  - family-names: Dasgupta
+    given-names: Prithviraj
+repository-code: "https://github.com/cesarcastellonUNF/beyondfptas-aina"
+abstract: "Code and preserved evidence for Beyond Reward: Evaluating Security Outcomes in Autonomous Cyber Defense. Author names follow the supplied manuscript."

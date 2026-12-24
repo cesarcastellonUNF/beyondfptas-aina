@@ -1,0 +1,11 @@
+{
+  "artifact_version": "1.0.0-rc.1",
+  "paper_version": "AINA v8.2",
+  "project_code_license": "GPL-3.0-or-later",
+  "license_text_matches_system_GPL3": true,
+  "canonical_evidence_manifest_passed": true,
+  "manuscript_unchanged": true,
+  "reader_links_resolve": true,
+  "verification_tests_passed": 11,
+  "full_campaign_rerun": false
+}

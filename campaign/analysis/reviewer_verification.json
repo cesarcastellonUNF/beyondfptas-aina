@@ -1,0 +1,90 @@
+{
+  "checked_utc": "2026-10-25T22:13:51.352966+00:00",
+  "type": "Reanalysis of archived observations; no new simulation and no independent experimental replication.",
+  "verification_environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "scipy": "1.17.0",
+    "numpy": "2.3.5"
+  },
+  "notebook_example_reproduced": {
+    "budget": 10,
+    "epsilon": 0.1,
+    "chosen": [
+      "u1",
+      "u2"
+    ],
+    "cost": 9.0,
+    "profit": 0.5083224935478721,
+    "notebook_cell_source_unchanged": true
+  },
+  "checks": {
+    "detailed_results.csv": {
+      "rows": 36,
+      "matches_archived_values": true,
+      "numeric_tolerance": 1e-10
+    },
+    "method_comparisons.csv": {
+      "rows": 28,
+      "matches_archived_values": true,
+      "numeric_tolerance": 1e-10
+    },
+    "selection_timing.csv": {
+      "rows": 8,
+      "matches_archived_values": true,
+      "numeric_tolerance": 1e-10
+    },
+    "across_repeats.csv": {
+      "rows": 32,
+      "matches_archived_values": true,
+      "numeric_tolerance": 1e-10
+    },
+    "acceptance_sensitivity.csv": {
+      "rows": 1152,
+      "matches_archived_values": true,
+      "numeric_tolerance": 1e-10
+    },
+    "integrity_audit.json": {
+      "matches_archived_values": true,
+      "checks": {
+        "episode_count": 18400,
+        "evaluation_episodes": 18000,
+        "calibration_episodes": 400,
+        "evaluation_cells": 180,
+        "episodes_per_cell": 100,
+        "unique_evaluation_initial_seeds": 1000,
+        "calibration_evaluation_seeds_disjoint": true,
+        "runtime_seconds": 13580.235584151931,
+        "failed_deployments": 0,
+        "script_hashes_match": {
+          "analyze.py": true,
+          "evaluate.py": true,
+          "planning.py": true,
+          "test_validation.py": true
+        },
+        "trace_steps": 1840000,
+        "reward_decomposition_max_error": 4.440892098500626e-16,
+        "episode_trace_aggregates_match": true,
+        "event_records": 786029,
+        "event_aggregates_match": true,
+        "plans": 18000,
+        "plan_budgets_uniqueness_exclusion_verified": true,
+        "exact_objectives_independently_enumerated": true,
+        "minimum_fptas_surrogate_ratio": 0.950503723171267
+      }
+    },
+    "uniform_minus_frozen_exposure_Meander_C4": {
+      "repeat_level_differences": [
+        15.209999999999999,
+        18.18,
+        19.33,
+        16.51,
+        8.959999999999999
+      ],
+      "mean": 15.638,
+      "ci95_low": 10.608422370742172,
+      "ci95_high": 20.667577629257828,
+      "units": "root-host-turns per episode",
+      "note": "5.82 [0.08,11.56] is uniform minus reactive; direct uniform minus frozen is 15.64 [10.61,20.67]."
+    }
+  }
+}

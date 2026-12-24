@@ -1,0 +1,5 @@
+red,budget,nominal_passing_repeats,threshold_combinations,sensitivity_min,sensitivity_max
+B_lineAgent,4,5,36,4,5
+B_lineAgent,8,5,36,0,5
+RedMeanderAgent,4,5,36,2,5
+RedMeanderAgent,8,2,36,2,4

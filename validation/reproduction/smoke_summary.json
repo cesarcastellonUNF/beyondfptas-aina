@@ -1,0 +1,16 @@
+{
+  "episode_count": 80,
+  "failed_deployments": 0,
+  "seconds": 13.131364315999917,
+  "phases": {
+    "calibration": 8,
+    "evaluation": 72
+  },
+  "trace_steps": 1600,
+  "simulator_git_commit": null,
+  "tracked_python_diff": null,
+  "simulator_source_hashes_match_recorded": true,
+  "evaluator_source_hashes_match_recorded": true,
+  "episode_outcomes_unchanged_by_launcher": true,
+  "full_campaign_replication": false
+}

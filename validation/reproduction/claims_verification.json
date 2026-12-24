@@ -1,0 +1,70 @@
+{
+  "archived_data_verification": true,
+  "simulator_rerun": false,
+  "episode_summaries_recomputed": 180,
+  "summary_values_match_archive": true,
+  "sensitivity_rows_recomputed": 1152,
+  "sensitivity_values_match_archive": true,
+  "calibrated_plan_values_checked": 8000,
+  "adaptive_updates_checked": 2000,
+  "simulator_source_files_matched": 355,
+  "successful_deployments": 76890,
+  "frozen_screen_results": [
+    {
+      "red": "B_lineAgent",
+      "budget": 4,
+      "nominal_passing_repeats": 5,
+      "threshold_combinations": 36,
+      "sensitivity_min": 4,
+      "sensitivity_max": 5
+    },
+    {
+      "red": "B_lineAgent",
+      "budget": 8,
+      "nominal_passing_repeats": 5,
+      "threshold_combinations": 36,
+      "sensitivity_min": 0,
+      "sensitivity_max": 5
+    },
+    {
+      "red": "RedMeanderAgent",
+      "budget": 4,
+      "nominal_passing_repeats": 5,
+      "threshold_combinations": 36,
+      "sensitivity_min": 2,
+      "sensitivity_max": 5
+    },
+    {
+      "red": "RedMeanderAgent",
+      "budget": 8,
+      "nominal_passing_repeats": 2,
+      "threshold_combinations": 36,
+      "sensitivity_min": 2,
+      "sensitivity_max": 4
+    }
+  ],
+  "selector_equivalence": [
+    {
+      "comparator": "residual_exact",
+      "matched_evaluations": 2000,
+      "identical_ordered_plans": 2000,
+      "identical_episode_outcomes": 2000,
+      "excluded_fields": "arm;episode_id"
+    },
+    {
+      "comparator": "greedy_value",
+      "matched_evaluations": 2000,
+      "identical_ordered_plans": 2000,
+      "identical_episode_outcomes": 2000,
+      "excluded_fields": "arm;episode_id"
+    },
+    {
+      "comparator": "greedy_density",
+      "matched_evaluations": 2000,
+      "identical_ordered_plans": 2000,
+      "identical_episode_outcomes": 2000,
+      "excluded_fields": "arm;episode_id"
+    }
+  ],
+  "outcome_identity_scope": "Every episode-summary field except arm and episode_id; timings and per-step trajectories are not asserted identical"
+}

@@ -1,0 +1,7 @@
+numpy==1.26.4
+gym==0.26.2
+PyYAML>=6,<7
+prettytable>=3.8,<4
+paramiko>=3,<6
+docutils>=0.20,<1
+scipy>=1.10,<2

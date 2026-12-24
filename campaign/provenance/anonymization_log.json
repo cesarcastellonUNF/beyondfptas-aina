@@ -1,0 +1,287 @@
+{
+  "prepared_utc": "2026-10-25T22:11:50.498070+00:00",
+  "scope": "Anonymous reviewer copy; no new experiment and no changes to experimental evaluator/planner logic or numerical observations.",
+  "changes": [
+    {
+      "file": "raw/results_main/protocol.json",
+      "change": "Replace recorded local repository path with neutral placeholder only."
+    },
+    {
+      "file": "configuration/protocol_original.json",
+      "change": "Replace recorded local repository path with neutral placeholder only."
+    },
+    {
+      "file": "analysis/protocol.json",
+      "change": "Replace recorded local repository path with neutral placeholder only."
+    },
+    {
+      "file": "notebook/BBAG_CODE_v1.ipynb",
+      "change": "Remove execution/account/Colab metadata and execution counters; preserve cell source and output content."
+    },
+    {
+      "file": "simulator_snapshot/cage2-source-anonymous.tar.gz",
+      "change": "Rebuild archive with neutral ownership/timestamps; omit .git metadata/history and sanitize bundled tutorial notebook metadata. Runtime source files unchanged.",
+      "git_entries_omitted": 43,
+      "notebooks_metadata_sanitized": [
+        "./CybORG/CybORG/Tutorial/5. Wrappers.ipynb",
+        "./CybORG/CybORG/Tutorial/2. Observations.ipynb",
+        "./CybORG/CybORG/Tutorial/6. Agents.ipynb",
+        "./CybORG/CybORG/Tutorial/1. Introduction.ipynb",
+        "./CybORG/CybORG/Tutorial/4. Debugging Tools.ipynb",
+        "./CybORG/CybORG/Tutorial/3. Actions.ipynb",
+        "./CybORG/CybORG/Shared/Scenarios/Scenario_Creator.ipynb"
+      ]
+    },
+    {
+      "file": "scripts/audit_campaign.py",
+      "change": "Portable copy of archived audit_main.py: package-relative inputs, command-line output directory with overwrite guard, and disable Python bytecode caches. Assertions/statistical calculations unchanged.",
+      "original_sha256": "3a181ce5a384caeca57fac629b1aebab101d584421faced9745ef26526d306e7"
+    }
+  ],
+  "omitted_material": [
+    "Redundant intermediate trace artifact; canonical steps.jsonl retained in full.",
+    "Superseded author-facing assessment reports and kit planning instructions; replaced by current reviewer guidance.",
+    "Original consolidation manifest/checklist/verifier; replaced by manifest for actual reviewer payload.",
+    "Original simulator snapshot comparison; replaced by verification against recorded source hashes."
+  ],
+  "original_and_reviewer_files": [
+    {
+      "file": "raw/results_main/calibration-r0-RedMeanderAgent-t100.json",
+      "original_sha256": "35870d96968aa16cb23aa5a4a6dbeb65c627860b2544d15848a13bf9cd9975d8",
+      "reviewer_sha256": "35870d96968aa16cb23aa5a4a6dbeb65c627860b2544d15848a13bf9cd9975d8",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/calibration-r4-RedMeanderAgent-t100.json",
+      "original_sha256": "49e7c2a4f4f560916336f743eba0c459b6648a059e16a8f40dcee107b035f3d7",
+      "reviewer_sha256": "49e7c2a4f4f560916336f743eba0c459b6648a059e16a8f40dcee107b035f3d7",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/steps.jsonl",
+      "original_sha256": "c41ce6ed15182a4cb4d31106638a73ff0ceda79cb2cf553e120b503468c0764c",
+      "reviewer_sha256": "c41ce6ed15182a4cb4d31106638a73ff0ceda79cb2cf553e120b503468c0764c",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/calibration-r3-RedMeanderAgent-t100.json",
+      "original_sha256": "7519afd5f5172e5c26e2c8c6911fe3b07be5bb3671214759cdb798fd384f6c70",
+      "reviewer_sha256": "7519afd5f5172e5c26e2c8c6911fe3b07be5bb3671214759cdb798fd384f6c70",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/calibration-r2-B_lineAgent-t100.json",
+      "original_sha256": "d1ea8e683df4abaffa5a04da2cd56bb2fd2d861c5dd668ec4a33c3e0ef6c03b8",
+      "reviewer_sha256": "d1ea8e683df4abaffa5a04da2cd56bb2fd2d861c5dd668ec4a33c3e0ef6c03b8",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/plans.jsonl",
+      "original_sha256": "134136181fb29eb6c5f0ff587617ccbb38e11759b94e54ddd077c42b112be964",
+      "reviewer_sha256": "134136181fb29eb6c5f0ff587617ccbb38e11759b94e54ddd077c42b112be964",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/summary.csv",
+      "original_sha256": "0e8f988ac3beb0bf44d9155771b56408015daf97c681fb2703dc39d0882c6d03",
+      "reviewer_sha256": "0e8f988ac3beb0bf44d9155771b56408015daf97c681fb2703dc39d0882c6d03",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/completion.json",
+      "original_sha256": "327194aa720ce03ed9cb51eb70cd0b550b1ab9dc8d7dcdc1f78387f777b284fe",
+      "reviewer_sha256": "327194aa720ce03ed9cb51eb70cd0b550b1ab9dc8d7dcdc1f78387f777b284fe",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/calibration-r3-B_lineAgent-t100.json",
+      "original_sha256": "7d223fd9f9ad222929ab515d6ef7c2d869200713b09f48850a9d2e4a802c5f3c",
+      "reviewer_sha256": "7d223fd9f9ad222929ab515d6ef7c2d869200713b09f48850a9d2e4a802c5f3c",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/calibration-r0-B_lineAgent-t100.json",
+      "original_sha256": "b3e8f67538a73b3cdf7a6d9979466718a2efeeb0df1fac778cb880c69c38aac6",
+      "reviewer_sha256": "b3e8f67538a73b3cdf7a6d9979466718a2efeeb0df1fac778cb880c69c38aac6",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/compatibility_probe.json",
+      "original_sha256": "9aa9b8ae4b8b682bf1e99fd54d4dfe281aaafcf2fb8f42fd477a58f8a6cc9b25",
+      "reviewer_sha256": "9aa9b8ae4b8b682bf1e99fd54d4dfe281aaafcf2fb8f42fd477a58f8a6cc9b25",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/calibration-r1-B_lineAgent-t100.json",
+      "original_sha256": "b1b5735c5328b08c9d48679f71ee9f71f218fdb932d722eab0829763f5d46aee",
+      "reviewer_sha256": "b1b5735c5328b08c9d48679f71ee9f71f218fdb932d722eab0829763f5d46aee",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/calibration-r1-RedMeanderAgent-t100.json",
+      "original_sha256": "00d8b7bc67792a5707c10633baa2858199dfe2265e6a9870f5a609981f93b58f",
+      "reviewer_sha256": "00d8b7bc67792a5707c10633baa2858199dfe2265e6a9870f5a609981f93b58f",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/episodes.csv",
+      "original_sha256": "c3d56b4715988942645fd44eef50e59a5e445a6138b3a32243a37b9533914b21",
+      "reviewer_sha256": "c3d56b4715988942645fd44eef50e59a5e445a6138b3a32243a37b9533914b21",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/episodes.jsonl",
+      "original_sha256": "7913be17f860dac19947a07f00f65f5b77577f6a28c5c3057fde90254bb13d9f",
+      "reviewer_sha256": "7913be17f860dac19947a07f00f65f5b77577f6a28c5c3057fde90254bb13d9f",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/calibration-r2-RedMeanderAgent-t100.json",
+      "original_sha256": "8e8905d8119a46508b727262af392c85a444a766d2894680d2c9071184feda8d",
+      "reviewer_sha256": "8e8905d8119a46508b727262af392c85a444a766d2894680d2c9071184feda8d",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/protocol.json",
+      "original_sha256": "55c4f50a6e8f2d0919ffb339043e1bcc2a50b3d9f224f5ed9d68f1b64109e4a8",
+      "reviewer_sha256": "3534450b9f7a1cc715b910e147337eaaaed988bd76b3d006f6692792d65e47e7",
+      "byte_identical": false
+    },
+    {
+      "file": "raw/results_main/calibration-r4-B_lineAgent-t100.json",
+      "original_sha256": "5702637de6a0f0837a65a9e0c86f54bfdbccb5e887acaa4868d28c31abcde1eb",
+      "reviewer_sha256": "5702637de6a0f0837a65a9e0c86f54bfdbccb5e887acaa4868d28c31abcde1eb",
+      "byte_identical": true
+    },
+    {
+      "file": "raw/results_main/events.jsonl",
+      "original_sha256": "32d30140539338c9efccf15b530318d4f39961093740380e2e0eb3073b492b30",
+      "reviewer_sha256": "32d30140539338c9efccf15b530318d4f39961093740380e2e0eb3073b492b30",
+      "byte_identical": true
+    },
+    {
+      "file": "source/evaluate.py",
+      "original_sha256": "d25ebc5028e1149b77b67c24a5bff3ef11c4005e6814a8e1309fb243df583f61",
+      "reviewer_sha256": "d25ebc5028e1149b77b67c24a5bff3ef11c4005e6814a8e1309fb243df583f61",
+      "byte_identical": true
+    },
+    {
+      "file": "source/planning.py",
+      "original_sha256": "46760bd78f99ccaab9b6a6f3988ade71eea078917ab2a11f5fa920f7e8d7f692",
+      "reviewer_sha256": "46760bd78f99ccaab9b6a6f3988ade71eea078917ab2a11f5fa920f7e8d7f692",
+      "byte_identical": true
+    },
+    {
+      "file": "source/analyze.py",
+      "original_sha256": "cd9c8986f6809b59a133229636b8d0e7177cb34d481e9358300901fc09fa1143",
+      "reviewer_sha256": "cd9c8986f6809b59a133229636b8d0e7177cb34d481e9358300901fc09fa1143",
+      "byte_identical": true
+    },
+    {
+      "file": "source/test_validation.py",
+      "original_sha256": "f6d11bb115f320817bc37e98021e4f6af3d6a013d76a751fafb36b42da23f045",
+      "reviewer_sha256": "f6d11bb115f320817bc37e98021e4f6af3d6a013d76a751fafb36b42da23f045",
+      "byte_identical": true
+    },
+    {
+      "file": "source/requirements.txt",
+      "original_sha256": "804c8762bedd76546dd0be116b87e45ff150c7446a2780fb4d62edd29976fdad",
+      "reviewer_sha256": "804c8762bedd76546dd0be116b87e45ff150c7446a2780fb4d62edd29976fdad",
+      "byte_identical": true
+    },
+    {
+      "file": "source/validation_tests.txt",
+      "original_sha256": "9c18464078fdef53abb6ee3c5383d96b5b022b5a121760e29155277ec683e899",
+      "reviewer_sha256": "9c18464078fdef53abb6ee3c5383d96b5b022b5a121760e29155277ec683e899",
+      "byte_identical": true
+    },
+    {
+      "file": "configuration/environment_recorded.json",
+      "original_sha256": "cf31f3c9a044c4ce95c06cd3ea0886bf943f32235318a242a6c0e6da2aaa7eef",
+      "reviewer_sha256": "cf31f3c9a044c4ce95c06cd3ea0886bf943f32235318a242a6c0e6da2aaa7eef",
+      "byte_identical": true
+    },
+    {
+      "file": "configuration/protocol_original.json",
+      "original_sha256": "55c4f50a6e8f2d0919ffb339043e1bcc2a50b3d9f224f5ed9d68f1b64109e4a8",
+      "reviewer_sha256": "3534450b9f7a1cc715b910e147337eaaaed988bd76b3d006f6692792d65e47e7",
+      "byte_identical": false
+    },
+    {
+      "file": "configuration/screen_criteria.json",
+      "original_sha256": "322844d29078eba813dd355a91b630df49b56f7f6d3da695e0e67e31d4e5765c",
+      "reviewer_sha256": "322844d29078eba813dd355a91b630df49b56f7f6d3da695e0e67e31d4e5765c",
+      "byte_identical": true
+    },
+    {
+      "file": "analysis/acceptance_sensitivity.csv",
+      "original_sha256": "278f296c7ad7cd1410df5f61c3e9b9907c4d02227fd6499e5f0d569af530a0a4",
+      "reviewer_sha256": "278f296c7ad7cd1410df5f61c3e9b9907c4d02227fd6499e5f0d569af530a0a4",
+      "byte_identical": true
+    },
+    {
+      "file": "analysis/across_repeats.csv",
+      "original_sha256": "d8cb01ad0ac37b1846a860a104ebcc957ffa8a09c376fea24b05e81e9504e5ab",
+      "reviewer_sha256": "d8cb01ad0ac37b1846a860a104ebcc957ffa8a09c376fea24b05e81e9504e5ab",
+      "byte_identical": true
+    },
+    {
+      "file": "analysis/completion.json",
+      "original_sha256": "327194aa720ce03ed9cb51eb70cd0b550b1ab9dc8d7dcdc1f78387f777b284fe",
+      "reviewer_sha256": "327194aa720ce03ed9cb51eb70cd0b550b1ab9dc8d7dcdc1f78387f777b284fe",
+      "byte_identical": true
+    },
+    {
+      "file": "analysis/detailed_results.csv",
+      "original_sha256": "fff772f8082b0d9cbefc747dfe210fcd6b2a689f5ac80500cd4dd1023ff26197",
+      "reviewer_sha256": "fff772f8082b0d9cbefc747dfe210fcd6b2a689f5ac80500cd4dd1023ff26197",
+      "byte_identical": true
+    },
+    {
+      "file": "analysis/integrity_audit.json",
+      "original_sha256": "07fbc6c095f5eda8a7a83caab3815e2321bc034ad0bebd7af0fd2757830d7ef9",
+      "reviewer_sha256": "07fbc6c095f5eda8a7a83caab3815e2321bc034ad0bebd7af0fd2757830d7ef9",
+      "byte_identical": true
+    },
+    {
+      "file": "analysis/main_findings.png",
+      "original_sha256": "d5a1182a396256bbe76708fa915790410519b7656e6956745fd7b04b1ab90ae3",
+      "reviewer_sha256": "d5a1182a396256bbe76708fa915790410519b7656e6956745fd7b04b1ab90ae3",
+      "byte_identical": true
+    },
+    {
+      "file": "analysis/method_comparisons.csv",
+      "original_sha256": "80fd9524e388a01a7ce1132664d7019d7de295ba2a856bcc1234b4771371266a",
+      "reviewer_sha256": "80fd9524e388a01a7ce1132664d7019d7de295ba2a856bcc1234b4771371266a",
+      "byte_identical": true
+    },
+    {
+      "file": "analysis/protocol.json",
+      "original_sha256": "55c4f50a6e8f2d0919ffb339043e1bcc2a50b3d9f224f5ed9d68f1b64109e4a8",
+      "reviewer_sha256": "3534450b9f7a1cc715b910e147337eaaaed988bd76b3d006f6692792d65e47e7",
+      "byte_identical": false
+    },
+    {
+      "file": "analysis/selection_timing.csv",
+      "original_sha256": "0ec8cc235baf01891c83d6ef9428c83d9bd4c0b91b06f5682649c3aa1a538d41",
+      "reviewer_sha256": "0ec8cc235baf01891c83d6ef9428c83d9bd4c0b91b06f5682649c3aa1a538d41",
+      "byte_identical": true
+    },
+    {
+      "file": "analysis/summary.csv",
+      "original_sha256": "0e8f988ac3beb0bf44d9155771b56408015daf97c681fb2703dc39d0882c6d03",
+      "reviewer_sha256": "0e8f988ac3beb0bf44d9155771b56408015daf97c681fb2703dc39d0882c6d03",
+      "byte_identical": true
+    },
+    {
+      "file": "notebook/BBAG_CODE_v1.ipynb",
+      "original_sha256": "83f58d00982a8fee3b66f29967b29252b67a38ba51b92dd1647ae7ed72cfdfd4",
+      "reviewer_sha256": "1feae3f4b93f66ceb967b5ee7c580e65b61521c8edaf8b312f1616adf616e228",
+      "byte_identical": false,
+      "cell_source_unchanged": true
+    }
+  ],
+  "notebook_original_sha256": "83f58d00982a8fee3b66f29967b29252b67a38ba51b92dd1647ae7ed72cfdfd4",
+  "notebook_reviewer_sha256": "feaf0fa4b07710228ac471388210bdfb442932af277938d73f29f12104bb29fb",
+  "notebook_scope": "Static illustrative example; not the corrected grouped CybORG planner. Original hash identifies preserved author-held source; reviewer copy has sanitized metadata."
+}

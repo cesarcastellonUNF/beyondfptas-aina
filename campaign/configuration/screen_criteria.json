@@ -1,0 +1,13 @@
+{
+  "recorded_before_main_outcomes": true,
+  "workflow": "exploratory; not preregistered confirmatory research",
+  "per": "repetition, attacker, horizon, budget and non-reactive arm",
+  "mean_reward_gain_min": 0,
+  "mean_root_host_turn_increase_max": 0,
+  "mean_observed_response_delay_increase_max_turns": 1,
+  "all_100_paired_episode_response_means_required": true,
+  "response_censored_event_count_must_not_exceed_matched_reactive_cell": true,
+  "zero_failed_deployments_required": true,
+  "interpretation": "descriptive research screen, not a safety certificate; count criterion does not guarantee a non-increasing censoring rate",
+  "implementation": "source/evaluate.py:summarize"
+}

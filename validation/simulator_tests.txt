@@ -1,0 +1,22 @@
+test_failed_attempt_does_not_count_remediation (test_validation.EventTests.test_failed_attempt_does_not_count_remediation) ... ok
+test_false_alert_and_excluded_initial_host (test_validation.EventTests.test_false_alert_and_excluded_initial_host) ... ok
+test_last_step_compromise_is_censored_at_zero_followup (test_validation.EventTests.test_last_step_compromise_is_censored_at_zero_followup) ... ok
+test_reinfection_is_new_event (test_validation.EventTests.test_reinfection_is_new_event) ... ok
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+test_probe_and_plans_have_no_duplicate_or_cross_group_placements (test_validation.IntegrationTests.test_probe_and_plans_have_no_duplicate_or_cross_group_placements) ... ok
+test_seed_repeatability_and_reward_accounting (test_validation.IntegrationTests.test_seed_repeatability_and_reward_accounting) ... ok
+test_wrapper_order_and_reward_calculator_survives_reset (test_validation.IntegrationTests.test_wrapper_order_and_reward_calculator_survives_reset) ... ok
+test_infeasible_maximum_does_not_erase_affordable_item (test_validation.PlanningTests.test_infeasible_maximum_does_not_erase_affordable_item) ... ok
+test_multiple_choice_exact_and_approximation (test_validation.PlanningTests.test_multiple_choice_exact_and_approximation) ... ok
+test_mutual_exclusion (test_validation.PlanningTests.test_mutual_exclusion) ... ok
+test_random_can_select_zero_profit_and_is_reproducible (test_validation.PlanningTests.test_random_can_select_zero_profit_and_is_reproducible) ... ok
+test_reject_invalid_inputs (test_validation.PlanningTests.test_reject_invalid_inputs) ... ok
+test_zero_profit_and_empty_instance (test_validation.PlanningTests.test_zero_profit_and_empty_instance) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.770s
+
+OK

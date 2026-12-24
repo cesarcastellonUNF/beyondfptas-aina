@@ -1,0 +1,13 @@
+{
+  "fresh_local_checkout": true,
+  "archive_reassembled_from_six_parts": true,
+  "canonical_manifest_passed": true,
+  "submission_csv_files_match": {
+    "response_rates.csv": true,
+    "reward_components.csv": true,
+    "reward_reweighting.csv": true,
+    "budget_comparisons.csv": true,
+    "main_results.csv": true,
+    "paired_block_differences.csv": true
+  }
+}

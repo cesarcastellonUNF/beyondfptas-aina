@@ -1,0 +1,30 @@
+{
+  "episode_count": 80,
+  "failed_deployments": 0,
+  "seconds": 15.077880528999913,
+  "phases": {
+    "calibration": 8,
+    "evaluation": 72
+  },
+  "arms": [
+    "adaptive_fptas",
+    "greedy_density",
+    "greedy_value",
+    "nominal_fptas",
+    "random",
+    "reactive",
+    "residual_exact",
+    "residual_fptas",
+    "uniform_fptas"
+  ],
+  "attackers": [
+    "B_lineAgent",
+    "RedMeanderAgent"
+  ],
+  "caps": [
+    4,
+    8
+  ],
+  "steps": 1600,
+  "full_campaign_replication": false
+}

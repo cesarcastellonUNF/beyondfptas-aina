@@ -1,0 +1,15 @@
+digraph framework {
+  graph [rankdir=TB, bgcolor="white", pad="0.2", nodesep="0.35", ranksep="0.45", fontname="Helvetica", label="Frozen-calibration path", labelloc="t", fontsize=14];
+  node [shape=box, style="rounded,filled", fillcolor="#edf3fa", color="#345475", fontname="Helvetica", fontsize=12, margin="0.18,0.12"];
+  edge [color="#345475", fontname="Helvetica", fontsize=10];
+  calibration [label="Separate reactive-only calibration\n40 episodes per attacker and repetition"];
+  weights [label="Frozen host-loss scores\nSeven bundle alternatives; q = 0.4"];
+  plan [label="Budgeted compatible-bundle selection\nCaps 4 / 8; grouped FPTAS and comparators"];
+  opening [label="Execute ordered decoy opening\nOpening actions displace reactive turns"];
+  fallback [label="Shared reactive fallback\nRestore highest-value flagged host; otherwise Monitor"];
+  sim [label="CybORG / CAGE Challenge 2, Scenario 2\nB-line or Meander; 100-turn episodes", fillcolor="#f4f4f4"];
+  logs [label="Record reward components, exposure,\ndetection, response, remediation and actual Impact", fillcolor="#e8f3ec"];
+  calibration -> weights -> plan -> opening -> fallback -> logs;
+  sim -> opening [label="action / observation", dir=both];
+  sim -> fallback [label="action / observation", dir=both];
+}

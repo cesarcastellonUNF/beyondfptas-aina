@@ -1,0 +1,14 @@
+test_identity_ignores_only_method_identifiers (test_claim_checks.ClaimCheckTests.test_identity_ignores_only_method_identifiers) ... ok
+test_missing_pairs_or_delay_fail (test_claim_checks.ClaimCheckTests.test_missing_pairs_or_delay_fail) ... ok
+test_same_mean_does_not_establish_episode_identity (test_claim_checks.ClaimCheckTests.test_same_mean_does_not_establish_episode_identity) ... ok
+test_worse_censored_count_fails (test_claim_checks.ClaimCheckTests.test_worse_censored_count_fails) ... ok
+test_zero_response_delay_is_observed (test_claim_checks.ClaimCheckTests.test_zero_response_delay_is_observed) ... ok
+test_git_discovery_stops_at_snapshot_parent (test_simulation_launcher.SnapshotIdentityTests.test_git_discovery_stops_at_snapshot_parent) ... ok
+test_five_identical_blocks_have_zero_width (test_submission_analysis.ContrastTests.test_five_identical_blocks_have_zero_width) ... ok
+test_interval_uses_four_degrees_of_freedom (test_submission_analysis.ContrastTests.test_interval_uses_four_degrees_of_freedom) ... ok
+test_rejects_episode_count_and_missing_blocks (test_submission_analysis.ContrastTests.test_rejects_episode_count_and_missing_blocks) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.009s
+
+OK

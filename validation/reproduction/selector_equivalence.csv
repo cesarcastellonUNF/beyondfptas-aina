@@ -1,0 +1,4 @@
+comparator,matched_evaluations,identical_ordered_plans,identical_episode_outcomes,excluded_fields
+residual_exact,2000,2000,2000,arm;episode_id
+greedy_value,2000,2000,2000,arm;episode_id
+greedy_density,2000,2000,2000,arm;episode_id

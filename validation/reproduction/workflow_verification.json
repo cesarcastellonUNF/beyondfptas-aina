@@ -1,0 +1,14 @@
+{
+  "checked_on": "2026-12-23",
+  "fresh_local_checkout": true,
+  "analysis_environment": "isolated venv; numpy 2.3.5 and scipy 1.17.0",
+  "simulator_environment": "isolated venv; simulator_tested_freeze.txt",
+  "python": "3.12.16",
+  "unit_tests_passed": 9,
+  "simulator_tests_passed": 13,
+  "manuscript_sha256": "b899bb520d25ee020430c7f2f04ae688d8a5c3c5d2a2de3ced12786fb05c5829",
+  "canonical_evidence_unchanged": true,
+  "full_campaign_rerun": false,
+  "smoke_campaign_episodes": 80,
+  "smoke_summary_analysis_completed": true
+}

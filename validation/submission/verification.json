@@ -1,0 +1,35 @@
+{
+  "analysis": "AINA v8.2 / AINA_v1.tex",
+  "simulator_rerun": false,
+  "evaluation_records": 18000,
+  "calibration_records": 400,
+  "blocks": 5,
+  "confidence_intervals": "paired block mean Student t, df=4, pointwise",
+  "expected_numeric_results_match": true,
+  "uniform_minus_frozen_Meander_cap4": {
+    "mean": 15.638,
+    "ci95_low": 10.608422370742172,
+    "ci95_high": 20.667577629257828,
+    "block_differences": [
+      15.21,
+      18.18,
+      19.33,
+      16.51,
+      8.96
+    ]
+  },
+  "action_cost_majority_threshold": 0.3784592145015112,
+  "response_rate_rounding_check": {
+    "section": "New analysis: count--rate disagreement",
+    "submitted_percentage_points": 0.51,
+    "correct_rounded_percentage_points": 0.5,
+    "computed_percentage_points": 0.5034393648627116,
+    "submitted_rounding_matches": false
+  },
+  "environment": {
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "input_sha256": "7913be17f860dac19947a07f00f65f5b77577f6a28c5c3057fde90254bb13d9f",
+  "submitted_tex_sha256": "b899bb520d25ee020430c7f2f04ae688d8a5c3c5d2a2de3ced12786fb05c5829"
+}

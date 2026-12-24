@@ -1,0 +1,11 @@
+{
+  "artifact_version": "1.0.0-rc.1",
+  "paper_version": "AINA v8.2",
+  "status": "release-candidate",
+  "project_code_license": "GPL-3.0-or-later",
+  "manuscript": "paper/AINA_v1.tex",
+  "manuscript_sha256": "b899bb520d25ee020430c7f2f04ae688d8a5c3c5d2a2de3ced12786fb05c5829",
+  "canonical_evidence_zip_sha256": "4f6e04ec677efd4a6906368f9711ba439438d41005cfaa7d4ccd45469fff8235",
+  "validation": "archived-data verification and functional simulation",
+  "full_campaign_rerun": false
+}

@@ -1,0 +1,41 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+repeat=0 red=B_lineAgent T=20 C=4 arm=reactive complete
+repeat=0 red=B_lineAgent T=20 C=4 arm=residual_fptas complete
+repeat=0 red=B_lineAgent T=20 C=4 arm=residual_exact complete
+repeat=0 red=B_lineAgent T=20 C=4 arm=greedy_value complete
+repeat=0 red=B_lineAgent T=20 C=4 arm=greedy_density complete
+repeat=0 red=B_lineAgent T=20 C=4 arm=random complete
+repeat=0 red=B_lineAgent T=20 C=4 arm=nominal_fptas complete
+repeat=0 red=B_lineAgent T=20 C=4 arm=uniform_fptas complete
+repeat=0 red=B_lineAgent T=20 C=4 arm=adaptive_fptas complete
+repeat=0 red=B_lineAgent T=20 C=8 arm=reactive complete
+repeat=0 red=B_lineAgent T=20 C=8 arm=residual_fptas complete
+repeat=0 red=B_lineAgent T=20 C=8 arm=residual_exact complete
+repeat=0 red=B_lineAgent T=20 C=8 arm=greedy_value complete
+repeat=0 red=B_lineAgent T=20 C=8 arm=greedy_density complete
+repeat=0 red=B_lineAgent T=20 C=8 arm=random complete
+repeat=0 red=B_lineAgent T=20 C=8 arm=nominal_fptas complete
+repeat=0 red=B_lineAgent T=20 C=8 arm=uniform_fptas complete
+repeat=0 red=B_lineAgent T=20 C=8 arm=adaptive_fptas complete
+repeat=0 red=RedMeanderAgent T=20 C=4 arm=reactive complete
+repeat=0 red=RedMeanderAgent T=20 C=4 arm=residual_fptas complete
+repeat=0 red=RedMeanderAgent T=20 C=4 arm=residual_exact complete
+repeat=0 red=RedMeanderAgent T=20 C=4 arm=greedy_value complete
+repeat=0 red=RedMeanderAgent T=20 C=4 arm=greedy_density complete
+repeat=0 red=RedMeanderAgent T=20 C=4 arm=random complete
+repeat=0 red=RedMeanderAgent T=20 C=4 arm=nominal_fptas complete
+repeat=0 red=RedMeanderAgent T=20 C=4 arm=uniform_fptas complete
+repeat=0 red=RedMeanderAgent T=20 C=4 arm=adaptive_fptas complete
+repeat=0 red=RedMeanderAgent T=20 C=8 arm=reactive complete
+repeat=0 red=RedMeanderAgent T=20 C=8 arm=residual_fptas complete
+repeat=0 red=RedMeanderAgent T=20 C=8 arm=residual_exact complete
+repeat=0 red=RedMeanderAgent T=20 C=8 arm=greedy_value complete
+repeat=0 red=RedMeanderAgent T=20 C=8 arm=greedy_density complete
+repeat=0 red=RedMeanderAgent T=20 C=8 arm=random complete
+repeat=0 red=RedMeanderAgent T=20 C=8 arm=nominal_fptas complete
+repeat=0 red=RedMeanderAgent T=20 C=8 arm=uniform_fptas complete
+repeat=0 red=RedMeanderAgent T=20 C=8 arm=adaptive_fptas complete
+{"out": "/workspace/scratch/8330447ced4c/beyondfptas/outputs/clean_smoke_campaign", "seconds": 15.077999658999943, "episodes": 80}

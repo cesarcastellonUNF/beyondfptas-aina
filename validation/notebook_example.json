@@ -1,0 +1,23 @@
+{
+  "budget": 10,
+  "epsilon": 0.1,
+  "results": {
+    "fptas": {
+      "chosen": [
+        "u1",
+        "u2"
+      ],
+      "cost": 9.0,
+      "profit": 0.5083224935478721
+    },
+    "exact": {
+      "chosen": [
+        "u1",
+        "u2"
+      ],
+      "cost": 9.0,
+      "profit": 0.5083224935478721
+    }
+  },
+  "scope": "Static notebook example; distinct from grouped CybORG planner."
+}

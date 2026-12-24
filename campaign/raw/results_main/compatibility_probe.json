@@ -1,0 +1,915 @@
+{
+  "attempts": [
+    {
+      "accepted": true,
+      "action": "DecoyApache",
+      "host": "Defender",
+      "new_ports": [
+        80
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyHarakaSMPT",
+      "host": "Defender",
+      "new_ports": [
+        25
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyTomcat",
+      "host": "Defender",
+      "new_ports": [
+        443
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyVsftpd",
+      "host": "Defender",
+      "new_ports": [
+        80
+      ],
+      "port_collision": true,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyFemitter",
+      "host": "Defender",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySSHD",
+      "host": "Defender",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySmss",
+      "host": "Defender",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySvchost",
+      "host": "Defender",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyApache",
+      "host": "Enterprise0",
+      "new_ports": [
+        80
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyHarakaSMPT",
+      "host": "Enterprise0",
+      "new_ports": [
+        25
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyTomcat",
+      "host": "Enterprise0",
+      "new_ports": [
+        443
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyVsftpd",
+      "host": "Enterprise0",
+      "new_ports": [
+        80
+      ],
+      "port_collision": true,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyFemitter",
+      "host": "Enterprise0",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySSHD",
+      "host": "Enterprise0",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySmss",
+      "host": "Enterprise0",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySvchost",
+      "host": "Enterprise0",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyFemitter",
+      "host": "Enterprise1",
+      "new_ports": [
+        21
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyApache",
+      "host": "Enterprise1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyHarakaSMPT",
+      "host": "Enterprise1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySSHD",
+      "host": "Enterprise1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySmss",
+      "host": "Enterprise1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySvchost",
+      "host": "Enterprise1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyTomcat",
+      "host": "Enterprise1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyVsftpd",
+      "host": "Enterprise1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyFemitter",
+      "host": "Enterprise2",
+      "new_ports": [
+        21
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyApache",
+      "host": "Enterprise2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyHarakaSMPT",
+      "host": "Enterprise2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySSHD",
+      "host": "Enterprise2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySmss",
+      "host": "Enterprise2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySvchost",
+      "host": "Enterprise2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyTomcat",
+      "host": "Enterprise2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyVsftpd",
+      "host": "Enterprise2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyApache",
+      "host": "Op_Host0",
+      "new_ports": [
+        80
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyHarakaSMPT",
+      "host": "Op_Host0",
+      "new_ports": [
+        25
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyTomcat",
+      "host": "Op_Host0",
+      "new_ports": [
+        443
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyVsftpd",
+      "host": "Op_Host0",
+      "new_ports": [
+        80
+      ],
+      "port_collision": true,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyFemitter",
+      "host": "Op_Host0",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySSHD",
+      "host": "Op_Host0",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySmss",
+      "host": "Op_Host0",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySvchost",
+      "host": "Op_Host0",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyApache",
+      "host": "Op_Host1",
+      "new_ports": [
+        80
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyHarakaSMPT",
+      "host": "Op_Host1",
+      "new_ports": [
+        25
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyTomcat",
+      "host": "Op_Host1",
+      "new_ports": [
+        443
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyVsftpd",
+      "host": "Op_Host1",
+      "new_ports": [
+        80
+      ],
+      "port_collision": true,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyFemitter",
+      "host": "Op_Host1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySSHD",
+      "host": "Op_Host1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySmss",
+      "host": "Op_Host1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySvchost",
+      "host": "Op_Host1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyApache",
+      "host": "Op_Host2",
+      "new_ports": [
+        80
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyHarakaSMPT",
+      "host": "Op_Host2",
+      "new_ports": [
+        25
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyTomcat",
+      "host": "Op_Host2",
+      "new_ports": [
+        443
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyVsftpd",
+      "host": "Op_Host2",
+      "new_ports": [
+        80
+      ],
+      "port_collision": true,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyFemitter",
+      "host": "Op_Host2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySSHD",
+      "host": "Op_Host2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySmss",
+      "host": "Op_Host2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySvchost",
+      "host": "Op_Host2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyApache",
+      "host": "Op_Server0",
+      "new_ports": [
+        80
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyHarakaSMPT",
+      "host": "Op_Server0",
+      "new_ports": [
+        25
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyTomcat",
+      "host": "Op_Server0",
+      "new_ports": [
+        443
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyVsftpd",
+      "host": "Op_Server0",
+      "new_ports": [
+        80
+      ],
+      "port_collision": true,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyFemitter",
+      "host": "Op_Server0",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySSHD",
+      "host": "Op_Server0",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySmss",
+      "host": "Op_Server0",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySvchost",
+      "host": "Op_Server0",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyApache",
+      "host": "User1",
+      "new_ports": [
+        80
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoySmss",
+      "host": "User1",
+      "new_ports": [
+        139
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoySvchost",
+      "host": "User1",
+      "new_ports": [
+        3389
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyTomcat",
+      "host": "User1",
+      "new_ports": [
+        443
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyFemitter",
+      "host": "User1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyHarakaSMPT",
+      "host": "User1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySSHD",
+      "host": "User1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyVsftpd",
+      "host": "User1",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyApache",
+      "host": "User2",
+      "new_ports": [
+        80
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyFemitter",
+      "host": "User2",
+      "new_ports": [
+        21
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoySSHD",
+      "host": "User2",
+      "new_ports": [
+        22
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoyTomcat",
+      "host": "User2",
+      "new_ports": [
+        443
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyHarakaSMPT",
+      "host": "User2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySmss",
+      "host": "User2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySvchost",
+      "host": "User2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyVsftpd",
+      "host": "User2",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": true,
+      "action": "DecoySSHD",
+      "host": "User3",
+      "new_ports": [
+        22
+      ],
+      "port_collision": false,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyVsftpd",
+      "host": "User3",
+      "new_ports": [
+        80
+      ],
+      "port_collision": true,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyApache",
+      "host": "User3",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyFemitter",
+      "host": "User3",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyHarakaSMPT",
+      "host": "User3",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySmss",
+      "host": "User3",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySvchost",
+      "host": "User3",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyTomcat",
+      "host": "User3",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyVsftpd",
+      "host": "User4",
+      "new_ports": [
+        80
+      ],
+      "port_collision": true,
+      "reported_success": "TRUE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyApache",
+      "host": "User4",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyFemitter",
+      "host": "User4",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyHarakaSMPT",
+      "host": "User4",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySSHD",
+      "host": "User4",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySmss",
+      "host": "User4",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoySvchost",
+      "host": "User4",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    },
+    {
+      "accepted": false,
+      "action": "DecoyTomcat",
+      "host": "User4",
+      "new_ports": [],
+      "port_collision": false,
+      "reported_success": "FALSE"
+    }
+  ],
+  "catalog": {
+    "Defender": [
+      "DecoyApache",
+      "DecoyHarakaSMPT",
+      "DecoyTomcat"
+    ],
+    "Enterprise0": [
+      "DecoyApache",
+      "DecoyHarakaSMPT",
+      "DecoyTomcat"
+    ],
+    "Enterprise1": [
+      "DecoyFemitter"
+    ],
+    "Enterprise2": [
+      "DecoyFemitter"
+    ],
+    "Op_Host0": [
+      "DecoyApache",
+      "DecoyHarakaSMPT",
+      "DecoyTomcat"
+    ],
+    "Op_Host1": [
+      "DecoyApache",
+      "DecoyHarakaSMPT",
+      "DecoyTomcat"
+    ],
+    "Op_Host2": [
+      "DecoyApache",
+      "DecoyHarakaSMPT",
+      "DecoyTomcat"
+    ],
+    "Op_Server0": [
+      "DecoyApache",
+      "DecoyHarakaSMPT",
+      "DecoyTomcat"
+    ],
+    "User1": [
+      "DecoyApache",
+      "DecoySmss",
+      "DecoySvchost",
+      "DecoyTomcat"
+    ],
+    "User2": [
+      "DecoyApache",
+      "DecoyFemitter",
+      "DecoySSHD",
+      "DecoyTomcat"
+    ],
+    "User3": [
+      "DecoySSHD"
+    ],
+    "User4": []
+  },
+  "host_weights": {
+    "Defender": 0.2,
+    "Enterprise0": 2.0,
+    "Enterprise1": 2.0,
+    "Enterprise2": 2.0,
+    "Op_Host0": 0.2,
+    "Op_Host1": 0.2,
+    "Op_Host2": 0.2,
+    "Op_Server0": 11.0,
+    "User0": 0.0,
+    "User1": 0.1,
+    "User2": 0.1,
+    "User3": 0.1,
+    "User4": 0.1
+  }
+}

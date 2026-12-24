@@ -1,0 +1,14 @@
+.venv*/
+__pycache__/
+*.py[cod]
+outputs/
+evidence/*.zip
+evidence/*.assembling
+campaign/raw/results_main/*.jsonl
+campaign/raw/results_main/episodes.csv
+campaign/raw/results_main/.*
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk

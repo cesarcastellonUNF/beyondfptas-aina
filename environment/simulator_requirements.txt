@@ -1,0 +1,8 @@
+# Compatibility environment tested for integration and a small pilot, Python 3.12.16.
+# This is not the original Python 3.10.12 / PyYAML 5.4.1 campaign environment.
+numpy==2.2.6
+gym==0.26.2
+PyYAML==6.0.3
+prettytable==3.17.0
+paramiko==4.0.0
+docutils==0.22.4

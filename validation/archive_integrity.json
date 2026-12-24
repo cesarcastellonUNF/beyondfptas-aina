@@ -1,0 +1,26 @@
+{
+  "episode_count": 18400,
+  "evaluation_episodes": 18000,
+  "calibration_episodes": 400,
+  "evaluation_cells": 180,
+  "episodes_per_cell": 100,
+  "unique_evaluation_initial_seeds": 1000,
+  "calibration_evaluation_seeds_disjoint": true,
+  "runtime_seconds": 13580.235584151931,
+  "failed_deployments": 0,
+  "script_hashes_match": {
+    "analyze.py": true,
+    "evaluate.py": true,
+    "planning.py": true,
+    "test_validation.py": true
+  },
+  "trace_steps": 1840000,
+  "reward_decomposition_max_error": 4.440892098500626e-16,
+  "episode_trace_aggregates_match": true,
+  "event_records": 786029,
+  "event_aggregates_match": true,
+  "plans": 18000,
+  "plan_budgets_uniqueness_exclusion_verified": true,
+  "exact_objectives_independently_enumerated": true,
+  "minimum_fptas_surrogate_ratio": 0.950503723171267
+}
