@@ -2,7 +2,7 @@
 
 Artifact version **1.0.0-rc.1** targets the supplied **AINA v8.2** manuscript. Its metadata is in `release.json`, and software citation metadata is in `CITATION.cff`. The label denotes a release candidate, not venue acceptance or a completed public release.
 
-The paper's fixed artifact revision is `ef8b6263a07dd4512476dc49bfc59964a437de79`; its reference record is in `artifact-reference.json` on the current branch. See `docs/PAPER_REFERENCE.md` for the linked paper copy and citation. Subsequent documentation additions do not change the cited snapshot.
+The paper's fixed artifact revision is `ef8b6263a07dd4512476dc49bfc59964a437de79`; its reference record is in `artifact-reference.json` on the current branch. See `docs/PAPER_REFERENCE.md` for the availability and citation snippets. Subsequent documentation additions do not change the cited snapshot.
 
 ## Reader entry point
 
